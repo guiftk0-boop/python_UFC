@@ -1,0 +1,9 @@
+import math
+num = float(input('Escreva um número:'))
+#num = int(input('Escreva um número:'))
+rq = math.sqrt(num)
+fl = math.floor(rq)
+# sqrt = num**(1/2)
+print("A raiz quadrada do número: de {} é igual a {}".format(num,fl))
+#print("Olá, mundo!")
+#.format(num,rq)

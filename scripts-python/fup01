@@ -1,0 +1,9 @@
+def funcao(h):
+    soma = 0
+    fatorial1 = 1
+    for i in range(1, h + 1, 1):
+        soma = soma + (1 / i) 
+    return soma
+h = int(input(":"))
+calculo = funcao(h)
+print(calculo)

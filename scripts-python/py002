@@ -1,0 +1,6 @@
+#import math 
+ca = float(input('Digíte o cateto adjacente:'))
+co = float(input('Digíte o cateto adjacente:'))
+h1 = (ca**2 + co**2) **(1/2)
+#h2 = math.sqrt(h1)
+print('A hipitenusa é {:.2f}'.format(h1))

@@ -1,0 +1,19 @@
+def fatorial(n):
+    fatorial = 1
+    for i in range(1,n + 1):
+        fatorial = fatorial * i
+    return fatorial
+
+
+def funcao(n,k):
+    fatorial1 = fatorial(n)
+    fatorial2 = fatorial(k)
+    sub = fatorial(n-k)
+    resposta = fatorial1 / (fatorial2 * (sub))
+    return resposta
+                            
+
+x1 = int(input(""))
+x2 = int(input(""))
+y = funcao(x1, x2)
+print(f"{y}")

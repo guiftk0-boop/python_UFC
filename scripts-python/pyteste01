@@ -1,0 +1,9 @@
+def media_notas(x):
+    soma = 0
+    for i in range(x):
+        notas = float(input(""))
+        soma = soma + notas
+    media = soma / 10
+    return media
+resultado = media_notas(10)
+print(resultado)
